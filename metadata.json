@@ -1,0 +1,7 @@
+{
+  "name": "LinguaSpark AI Dictionary",
+  "description": "A vibrant, AI-powered dictionary and language learning companion featuring visual definitions, native pronunciation, and personalized story generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
